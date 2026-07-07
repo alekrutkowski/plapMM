@@ -90,12 +90,6 @@ After installation:
 source(system.file("bench", "benchmark-plapMM.R", package = "plapMM"))
 ```
 
-A compatibility filename is also installed:
-
-```r
-source(system.file("bench", "benchmark-plap.R", package = "plapMM"))
-```
-
 Useful benchmark environment variables:
 
 ```sh
