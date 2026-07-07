@@ -37,11 +37,8 @@ map shared objects instead of receiving a full serialized copy.
 ## Installation
 
 ```r
-install.packages("plapMM_0.3.2.tar.gz", repos = NULL, type = "source")
+remotes::install_github('alekrutkowski/plapMM')
 ```
-
-On Windows this is intended to build with Rtools like any ordinary source
-package.
 
 ## Usage
 
