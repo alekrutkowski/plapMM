@@ -1,0 +1,22 @@
+Package: plapMM
+Type: Package
+Title: Parallel lapply Replacements Using mirai and mori
+Version: 0.3.2
+Authors@R: person("Alek", "Rutkowski", email = "alek.rutkowski@gmail.com", role = c("aut", "cre"))
+Description: Provides plapply() and plapplyLB(), two lapply-compatible helpers
+    that run work in parallel through local mirai daemons. Referenced globals
+    and large inputs are automatically prepared for compact shared-memory
+    transfer with mori when possible, reducing per-worker data duplication for
+    immutable atomic vectors, lists, and data frames. Worker-side session setup
+    mirrors attached packages in search-path order, loaded namespaces, library
+    paths, options, environment variables, and working directory from the caller.
+License: MIT + file LICENSE
+URL: https://github.com/alekrutkowski/plapMM
+BugReports: https://github.com/alekrutkowski/plapMM/issues
+Depends:
+    R (>= 4.3.0)
+Imports:
+    mirai (>= 2.6.0),
+    mori (>= 0.2.1)
+Encoding: UTF-8
+NeedsCompilation: no
